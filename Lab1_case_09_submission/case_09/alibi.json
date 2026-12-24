@@ -1,0 +1,26 @@
+[
+  {
+    "suspect_id": "S01",
+    "confirmed_by": "волонтер Сидір"
+  },
+  {
+    "suspect_id": "S03",
+    "confirmed_by": "волонтер Сидір"
+  },
+  {
+    "suspect_id": "S04",
+    "confirmed_by": "водій Юрченко"
+  },
+  {
+    "suspect_id": "S07",
+    "confirmed_by": "волонтер Сидір"
+  },
+  {
+    "suspect_id": "S08",
+    "confirmed_by": "турист Новак"
+  },
+  {
+    "suspect_id": "S10",
+    "confirmed_by": "волонтер Сидір"
+  }
+]

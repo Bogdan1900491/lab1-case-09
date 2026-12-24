@@ -1,0 +1,62 @@
+[
+  {
+    "witness": "вахтер Петренко",
+    "saw_suspect_id": "S01",
+    "room": "Бароко",
+    "hour": 16
+  },
+  {
+    "witness": "касирка Олійник",
+    "saw_suspect_id": "S03",
+    "room": "Вітражна",
+    "hour": 12
+  },
+  {
+    "witness": "студентка Гнатюк",
+    "saw_suspect_id": "S06",
+    "room": "Зброярня",
+    "hour": 9
+  },
+  {
+    "witness": "студентка Гнатюк",
+    "saw_suspect_id": "S06",
+    "room": "Бароко",
+    "hour": 9
+  },
+  {
+    "witness": "студентка Гнатюк",
+    "saw_suspect_id": "S06",
+    "room": "Гобеленова",
+    "hour": 16
+  },
+  {
+    "witness": "турист Новак",
+    "saw_suspect_id": "S07",
+    "room": "Вітражна",
+    "hour": 19
+  },
+  {
+    "witness": "студентка Гнатюк",
+    "saw_suspect_id": "S07",
+    "room": "Вітражна",
+    "hour": 19
+  },
+  {
+    "witness": "вахтер Петренко",
+    "saw_suspect_id": "S10",
+    "room": "Бароко",
+    "hour": 12
+  },
+  {
+    "witness": "вахтер Петренко",
+    "saw_suspect_id": "X01",
+    "room": "Зброярня",
+    "hour": 16
+  },
+  {
+    "witness": "касирка Олійник",
+    "saw_suspect_id": "X02",
+    "room": "Гобеленова",
+    "hour": 17
+  }
+]
